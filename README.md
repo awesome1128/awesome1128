@@ -1,11 +1,28 @@
 ## 👋 Hi.
 
-💻 **Mobile, Desktop Game & Full-Stack & AI & Automation & Chrome extension Developer** | JavaScript | Python | React | Next.js | Laravel | AWS  
+💻 **Senior Software Engineer, Full-Stack & AI & Automation & Chrome extension Developer** | JavaScript | Python | React | Next.js | Laravel | AWS  
 
-🔹 I specialize in building **scalable web & mobile applications** that combine automation, performance, and great user experience.  
-🔹 Mobile and Desktop Game Development.
-🔹 Experienced in delivering solutions for **finance, healthcare, and e-commerce industries**.  
-🔹 Passionate about **AI, full-stack development, and problem-solving**.  
+I am a **Senior Software Engineer, AI Researcher, and Full-Stack Developer** with extensive experience in software engineering, AI research, model training, and evaluation. I specialize in developing scalable software solutions while contributing to the advancement, improvement, and quality assessment of AI systems.
+
+My professional background combines full-stack software development with hands-on AI research and model evaluation. I have experience evaluating AI-generated responses, comparing and ranking model outputs, assessing model performance, validating datasets, identifying inaccuracies and inconsistencies, and providing structured feedback to improve AI accuracy, reasoning, reliability, and response quality.
+
+As a software engineer, I have a strong background in designing, developing, and maintaining modern web applications, backend systems, SaaS platforms, and API-driven solutions. I work across the full software development lifecycle, from technical research and architecture to implementation, integration, debugging, optimization, and production support.
+
+My technical expertise includes JavaScript, TypeScript, Python, Node.js, React, Next.js, backend frameworks, REST APIs, and database technologies such as PostgreSQL, MySQL, MongoDB, and SQLite.
+
+**Key Areas of Expertise**
+
+• **AI Model Training & Evaluation:** AI-generated response assessment, model output comparison and ranking, performance evaluation, quality assurance, data validation, and structured feedback.
+
+• **AI Research & Analysis:** AI capability research, model behavior analysis, response quality assessment, dataset preparation, error identification, and research-driven improvement of AI systems.
+
+• **Software Engineering:** Application architecture, backend development, REST API development, third-party integrations, system optimization, debugging, and production support.
+
+• **Full-Stack Development:** Responsive frontend development, scalable backend services, database-driven applications, SaaS platforms, and end-to-end software development.
+
+• **Technical Problem-Solving:** Analytical reasoning, complex debugging, performance optimization, technical research, code quality assessment, and continuous improvement.
+
+I bring together strong software engineering fundamentals, practical AI research experience, and analytical evaluation skills to help build better software products and improve the quality, reliability, and performance of AI-powered systems.
 
 ---
 
